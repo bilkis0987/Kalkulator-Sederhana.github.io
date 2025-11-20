@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kalkulator Sederhana</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="container">
+    <input type="text" id="hasil" readonly tabindex="1" />
+
+    <div class="calculator-grid">
+
+      <!-- baris 1 -->
+      <button class="operator" onclick="tambahKeHasil('/')">/</button>
+      <button class="operator" onclick="tambahKeHasil('*')">*</button>
+      <button class="operator" onclick="tambahKeHasil('+')">+</button>
+      <button id="clear" onclick="hapusHasil()">C</button>
+
+      <!-- baris 2 -->
+      <button onclick="tambahKeHasil('7')">7</button>
+      <button onclick="tambahKeHasil('8')">8</button>
+      <button onclick="tambahKeHasil('9')">9</button>
+      <button class="operator" onclick="tambahKeHasil('-')">-</button>
+
+      <!-- baris 3 -->
+      <button onclick="tambahKeHasil('4')">4</button>
+      <button onclick="tambahKeHasil('5')">5</button>
+      <button onclick="tambahKeHasil('6')">6</button>
+      <button class="operator" onclick="tambahKeHasil('*')">x</button>
+
+      <!-- baris 4 -->
+      <button onclick="tambahKeHasil('1')">1</button>
+      <button onclick="tambahKeHasil('2')">2</button>
+      <button onclick="tambahKeHasil('3')">3</button>
+      <button class="operator" onclick="tambahKeHasil('.')">.</button>
+
+      <!-- baris 5 -->
+      <button class="zero-button" onclick="tambahKeHasil('0')">0</button>
+      <button id="equals" class="operator" onclick="hitungHasil()">=</button>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
